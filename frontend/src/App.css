@@ -1,0 +1,130 @@
+.app-container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 32px;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 6px 24px 0px rgba(0,0,0,0.12);
+  font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+}
+
+.header-section {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  margin-bottom: 32px;
+  gap: 20px;
+}
+
+.select-group {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.select-group label {
+  font-weight: 500;
+  font-size: 1rem;
+}
+
+select {
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: 1px solid #b1b1b1;
+  min-width: 120px;
+}
+
+button {
+  padding: 10px 26px;
+  border-radius: 5px;
+  background-color: #2e67d1;
+  color: #fff;
+  border: none;
+  margin-left: 12px;
+  font-size: 1rem;
+  transition: background 0.2s;
+  cursor: pointer;
+}
+button:hover {
+  background-color: #1a4e96;
+}
+/* Extra styling for orange test server button */
+.test-server-btn {
+  background-color: #e35609;
+  color: #fff;
+}
+.test-server-btn:hover {
+  background-color: #b83708;
+}
+button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.display-section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 42px;
+  margin-top: 22px;
+  align-items: flex-start;
+}
+
+.data-table-container {
+  flex: 1 1 450px;
+  overflow-x: auto;
+  background: #f7f9fa;
+  border-radius: 7px;
+  padding: 12px 8px;
+  border: 1px solid #e5eaf0;
+  min-width: 400px;
+}
+
+.data-table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 0.95rem;
+}
+
+.data-table th {
+  background: #e3edfa;
+  font-weight: 600;
+  white-space: nowrap;
+  padding: 8px 12px;
+  border-bottom: 2px solid #b4bcc8;
+}
+
+.data-table td {
+  background: #fff;
+  padding: 8px 12px;
+  border-bottom: 1px solid #eeeff0;
+}
+/* Highlight selected/test row */
+.data-table tr.selected-row {
+  background: #fffbe6;
+  border: 2px solid #f5ad42;
+}
+/* Zebra stripes for clarity */
+.data-table tbody tr:nth-child(even) {
+  background: #f6f8fa;
+}
+/* Hover effect for table rows */
+.data-table tr:hover {
+  background: #f6fafb;
+}
+
+img.plot-image {
+  display: block;
+  margin: 0 auto 12px auto;
+  max-width: 500px;
+  width: 100%;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px #0001;
+  border: 1px solid #ddeeff;
+}
+
+@media (max-width: 980px) {
+  .display-section {
+    flex-direction: column;
+    gap: 28px;
+  }
+}
